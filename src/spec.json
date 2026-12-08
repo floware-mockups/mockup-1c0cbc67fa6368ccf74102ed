@@ -1,0 +1,189 @@
+{
+  "title": "Registro presenze del laboratorio didattico",
+  "description": "Consultazione delle presenze, degli orari e delle attività svolte nel laboratorio inventato Officina Lumo.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Presenze",
+      "description": "Registro giornaliero delle entrate, delle uscite e delle attività svolte.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "Attività svolte",
+          "value": "6"
+        },
+        {
+          "label": "Uscite registrate",
+          "value": "7"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Nubi-01",
+          "09:00",
+          "11:00",
+          "Modellazione con argilla"
+        ],
+        [
+          "12/05/2025",
+          "Vela-02",
+          "09:05",
+          "11:00",
+          "Disegno di forme"
+        ],
+        [
+          "12/05/2025",
+          "Lumo-03",
+          "09:10",
+          "11:00",
+          "Costruzione di un ponte"
+        ],
+        [
+          "13/05/2025",
+          "Nubi-04",
+          "09:00",
+          "11:15",
+          "Osservazione delle foglie"
+        ],
+        [
+          "13/05/2025",
+          "Vela-05",
+          "09:08",
+          "11:15",
+          "Stampa con forme"
+        ],
+        [
+          "14/05/2025",
+          "Lumo-06",
+          "09:02",
+          "11:00",
+          "Progetto di una lanterna"
+        ],
+        [
+          "14/05/2025",
+          "Nubi-07",
+          "09:12",
+          "11:00",
+          "Composizione di colori"
+        ],
+        [
+          "15/05/2025",
+          "Vela-08",
+          "09:00",
+          "—",
+          "Esperimenti con carta"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività del laboratorio",
+      "description": "Elenco delle attività didattiche svolte e dei partecipanti registrati.",
+      "metrics": [
+        {
+          "label": "Attività in elenco",
+          "value": "8"
+        },
+        {
+          "label": "Partecipanti coinvolti",
+          "value": "8"
+        },
+        {
+          "label": "Giornate considerate",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Nubi-01",
+          "09:00",
+          "11:00",
+          "Modellazione con argilla"
+        ],
+        [
+          "12/05/2025",
+          "Vela-02",
+          "09:05",
+          "11:00",
+          "Disegno di forme"
+        ],
+        [
+          "12/05/2025",
+          "Lumo-03",
+          "09:10",
+          "11:00",
+          "Costruzione di un ponte"
+        ],
+        [
+          "13/05/2025",
+          "Nubi-04",
+          "09:00",
+          "11:15",
+          "Osservazione delle foglie"
+        ],
+        [
+          "13/05/2025",
+          "Vela-05",
+          "09:08",
+          "11:15",
+          "Stampa con forme"
+        ],
+        [
+          "14/05/2025",
+          "Lumo-06",
+          "09:02",
+          "11:00",
+          "Progetto di una lanterna"
+        ],
+        [
+          "14/05/2025",
+          "Nubi-07",
+          "09:12",
+          "11:00",
+          "Composizione di colori"
+        ],
+        [
+          "15/05/2025",
+          "Vela-08",
+          "09:00",
+          "—",
+          "Esperimenti con carta"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ]
+    }
+  ]
+}
